@@ -1,2 +1,2 @@
-ayugespidertools[all]==3.18.0
-scrapy==2.19.0
+ayugespidertools[all]==3.19.0
+scrapy==2.20.0

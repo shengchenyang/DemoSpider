@@ -12,7 +12,7 @@ maintainers = [
 ]
 keywords = ["crawler", "scraping", "aiohttp", "asyncio", "scrapy"]
 dependencies = [
-    "ayugespidertools[all]==3.18.0",
+    "ayugespidertools[all]==3.19.0",
 ]
 
 [project.urls]
